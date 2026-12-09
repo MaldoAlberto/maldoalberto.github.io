@@ -11,9 +11,9 @@
     ],
     "summary": "Open-source tool that decides whether a circuit should run with error mitigation, partial QEC, or full fault tolerance.",
     "details": [
-      "Rotated surface-code memory experiments with Stim and PyMatching, with a threshold consistent with the published ~1%.",
-      "FTQC resource estimation in physical qubits and runtime, cross-checked against Azure Quantum Resource Estimator and CUDA-Q.",
-      "10,000+ lines of Python with CI tests. Apache 2.0."
+      "Surface-code threshold fits across SI1000 (0.40%), cheap-idle trapped-ion (0.85%), and SD6 (0.65%) noise models, cross-checked with Stim and PyMatching.",
+      "Estimates full fault-tolerance resource costs and the best reliability reachable under a qubit budget.",
+      "Python package and CLI with CI tests on Python 3.10–3.12; the paper documents assumptions, limitations, and negative results."
     ],
     "links": [
       {
@@ -23,6 +23,148 @@
       {
         "label": "GitHub",
         "url": "https://github.com/MaldoAlberto/qregime"
+      }
+    ]
+  },
+  {
+    "name": "negsearch",
+    "year": 2026,
+    "tags": [
+      "Quantum algorithms",
+      "QAOA",
+      "Optimization",
+      "Reproducible research"
+    ],
+    "summary": "Constraint-driven state preparation for amplitude amplification and QAOA, with an automaton-based construction for general feasible sets.",
+    "details": [
+      "Evaluates seven constraint families against exact formulas and probability predictions.",
+      "Includes circuit equivalence checks, hardware compilation studies, experiment scripts, raw results, figures, tables, and a research manuscript."
+    ],
+    "links": [
+      {
+        "label": "Code & experiments",
+        "url": "https://github.com/MaldoAlberto/negsearch"
+      },
+      {
+        "label": "Manuscript",
+        "url": "https://github.com/MaldoAlberto/negsearch/blob/main/main.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Quantum optimizer selector",
+    "year": 2026,
+    "tags": [
+      "Quantum compiler",
+      "Benchmarking",
+      "Qiskit",
+      "Research software"
+    ],
+    "summary": "An open benchmark asking whether a selector can choose an effective quantum-circuit optimization pipeline for a circuit and target hardware.",
+    "details": [
+      "Pilot: 80 compilations across four circuits, five hardware profiles, and four pipelines; every result is checked for circuit equivalence.",
+      "Reports that rules_v1 was tuned on the same 20 cases, so its score is marked optimistic."
+    ],
+    "links": [
+      {
+        "label": "Benchmark & leaderboard",
+        "url": "https://github.com/MaldoAlberto/quantum-optimizer-selector"
+      },
+      {
+        "label": "Contribution guide",
+        "url": "https://github.com/MaldoAlberto/quantum-optimizer-selector/blob/main/CONTRIBUTING.md"
+      }
+    ]
+  },
+  {
+    "name": "QAOA under a two-qubit gate budget",
+    "year": 2026,
+    "tags": [
+      "QAOA",
+      "Optimization",
+      "Quantum hardware",
+      "Benchmarking"
+    ],
+    "summary": "Studies how to get useful QAOA results when hardware limits the available two-qubit gates.",
+    "details": [
+      "Combines classical baselines, hardware-aware compilation, controls, and IBM Quantum runs.",
+      "Publishes notebooks, scripts, raw results, and assumptions for comparing gate-budget choices."
+    ],
+    "links": [
+      {
+        "label": "Code & results",
+        "url": "https://github.com/MaldoAlberto/qaoa-gate-budget"
+      },
+      {
+        "label": "Hardware runner",
+        "url": "https://github.com/MaldoAlberto/qaoa-gate-budget/blob/main/hardware/run_hw.py"
+      }
+    ]
+  },
+  {
+    "name": "Shor resource estimate",
+    "year": 2026,
+    "tags": [
+      "Shor's algorithm",
+      "Resource estimation",
+      "Qiskit",
+      "Reproducible research"
+    ],
+    "summary": "A rerunnable estimate of the resources needed by Shor's algorithm, separating circuit measurements, literature formulas, and model-based estimates.",
+    "details": [
+      "Builds and simulates modular arithmetic circuits for N = 15 and N = 21, then scales estimates through RSA-2048.",
+      "Includes rule checks, saved results, and scripts that rebuild the figures."
+    ],
+    "links": [
+      {
+        "label": "Code & assumptions",
+        "url": "https://github.com/MaldoAlberto/shor-resource-estimate"
+      }
+    ]
+  },
+  {
+    "name": "Steane code in 10 questions",
+    "year": 2026,
+    "tags": [
+      "Quantum error correction",
+      "Qiskit",
+      "Stim",
+      "Education"
+    ],
+    "summary": "A tested, interactive explanation of the Steane [[7,1,3]] code, from syndrome extraction to noisy-memory behavior.",
+    "details": [
+      "Checks all 21 single-qubit errors from both logical |0⟩ and |+⟩ states.",
+      "Compares decoder behavior under a small noisy-memory model and states what the model leaves out."
+    ],
+    "links": [
+      {
+        "label": "Notebook",
+        "url": "https://github.com/MaldoAlberto/steane-code/blob/main/steane_demo.ipynb"
+      },
+      {
+        "label": "Code & figures",
+        "url": "https://github.com/MaldoAlberto/steane-code"
+      }
+    ]
+  },
+  {
+    "name": "From CPU to QPU",
+    "year": 2026,
+    "tags": [
+      "Scientific computing",
+      "HPC",
+      "Quantum hardware",
+      "Benchmarking"
+    ],
+    "summary": "Compares one workload across Python, NumPy, Numba, GPU, and real QPU execution, with timing, memory, and noise results.",
+    "details": [
+      "Separates simulator scaling from QPU shot latency and documents where the circuit remains classically tractable.",
+      "Includes saved hardware results and a script to reproduce the IBM Quantum run."
+    ],
+    "links": [
+      {
+        "label": "Notebook & results",
+        "url": "https://github.com/MaldoAlberto/cpu-to-qpu"
       }
     ]
   },

@@ -1,41 +1,39 @@
-# maldoalberto.github.io
+# Alberto Maldonado Romo — Research Engineer
 
-Personal site of Alberto Maldonado Romo: research products, talks, and publications.
-Plain HTML, CSS, and JavaScript served by GitHub Pages. No build step.
+Portfolio of research, scientific software, and open-source work in quantum computing.
 
-## Add content
+I build and validate computational methods across quantum algorithms, optimization, error correction, resource estimation, and scientific computing. Projects emphasize reproducible experiments, explicit assumptions, classical baselines, and hardware-aware evaluation.
 
-Edit the JSON files in `data/`. The page renders them automatically.
+## Selected work
 
-- `data/products.json`: research products. Set `"featured": true` to show one at the top.
-- `data/talks.json`: talks and workshops. `date` (YYYY-MM-DD) sorts the list; `dateLabel` overrides the shown date; `"upcoming": true` adds a badge.
-- `data/publications.json`: selected publications.
+- [qregime](https://github.com/MaldoAlberto/qregime) — open-source decision tool for error mitigation, partial QEC, and fault-tolerant resource estimates.
+- [negsearch](https://github.com/MaldoAlberto/negsearch) — constraint-driven amplitude amplification and QAOA research.
+- [Quantum optimizer selector](https://github.com/MaldoAlberto/quantum-optimizer-selector) — verified benchmark for choosing circuit-optimization pipelines.
+- [QAOA under a two-qubit gate budget](https://github.com/MaldoAlberto/qaoa-gate-budget) — hardware-aware optimization experiments.
+- [Shor resource estimate](https://github.com/MaldoAlberto/shor-resource-estimate) — measured small circuits and transparent large-scale estimates.
+- [Steane code in 10 questions](https://github.com/MaldoAlberto/steane-code) — tested QEC notebook and noise study.
 
-Example talk:
+## Run the site locally
 
-```json
-{
-  "date": "2027-03-10",
-  "type": "Talk",
-  "title": "Talk title",
-  "event": "Event name",
-  "location": "City",
-  "links": [{ "label": "Slides", "url": "https://..." }]
-}
-```
-
-## Pages
-
-- `index.html`: home, rendered from `data/*.json` by `assets/main.js`.
-- `qregime.html`: qregime showcase, live demo embed, and precomputed results (`data/qregime-results.json`).
-- `playground.html`: Quantum Circuit Playground, a React 18 app (`assets/playground.js`, loaded from CDN with htm, no build step).
-
-## Preview locally
+Requires Node.js and npm.
 
 ```bash
-python3 -m http.server 8000
+npm install
+npm run dev
 ```
 
-Then open http://localhost:8000.
+Build and preview the production site:
 
-The previous site (2022) lives on the `legacy-2022` branch.
+```bash
+npm run build
+npm run preview
+```
+
+The site uses React, TypeScript, and Vite. Portfolio content lives in `data/`; standalone case studies and interactive tools live in the repository root.
+
+## Contact
+
+- [GitHub](https://github.com/MaldoAlberto)
+- [LinkedIn](https://linkedin.com/in/albertomaldonadoromo)
+- [Google Scholar](https://scholar.google.com/citations?user=vW75Y6QAAAAJ)
+- [ORCID](https://orcid.org/0000-0002-6342-3508)
